@@ -1,0 +1,48 @@
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .layout {
+    display: flex;
+    flex-direction: column;
+    height: 43.5vw;
+    width: 100vw;
+    border: 2px solid black;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+
+  .table {
+    display: flex;
+    gap: 0.35vw;
+    flex-direction: row;
+    justify-content: center;
+    border: 2px solid black;
+    height: fit-content;
+    width: fit-content;
+  }
+
+  .table > div {
+    cursor: pointer;
+    padding: 2vw 3.19vw;
+    /* background-color: rebeccapurple; */
+    justify-content: center;
+    /* border: 2px solid black; */
+    align-items: center;
+  }
+
+  .content {
+    padding: 8% 14.5%;
+    justify-content: center;
+    /* background-color: aqua; */
+    border: 2px solid black;
+    border-top: none;
+  }
+
+  .active {
+    background-color: aqua;
+  }
